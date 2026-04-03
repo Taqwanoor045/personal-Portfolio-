@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #222;
+  color: #fff;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ccc;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+/* About Section */
+.about-hero {
+  display: flex;
+  min-height: 90vh;
+}
+
+/* Left Image */
+.about-img {
+  width: 50%;
+}
+
+.about-img img {
+  width: 650px;
+  height: 560px;
+  object-fit: cover;
+}
+
+/* Right Content */
+.about-content {
+  width: 50%;
+  background: #111;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+}
+
+.about-content h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: #bbb;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+
+.back-button {
+  display: inline-block;
+  margin-top:0px;
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+}

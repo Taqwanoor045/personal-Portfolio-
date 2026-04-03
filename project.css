@@ -1,0 +1,41 @@
+.project-details {
+  padding: 60px;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.project-details h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.project-details img {
+  width: 50%;
+  height: auto;
+  margin: 10px 0;
+}
+
+.project-details p {
+  color: #bbb;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.project-taqwa img {
+  width: 50%;
+  height: auto;
+  margin: 0 0;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top:0px;
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+}
